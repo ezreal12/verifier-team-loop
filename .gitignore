@@ -1,0 +1,10 @@
+# opencode / omO runtime artifacts
+.omo/
+runs/
+undefined/
+
+# test logs
+*.jsonl
+
+# verifier checklists produced at runtime
+.opencode/state/
