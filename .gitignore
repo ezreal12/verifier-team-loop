@@ -8,3 +8,6 @@ undefined/
 
 # verifier checklists produced at runtime
 .opencode/state/
+
+# local-only install rule for this PC (never commit)
+LOCAL-INSTALL.md
